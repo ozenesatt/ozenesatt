@@ -1,27 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 165" width="420" height="165" role="img" aria-label="XDPFW">
-  <rect width="420" height="165" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
-  <rect x="0" y="0" width="420" height="3" rx="1.5" fill="#2563eb"/>
+  <rect width="420" height="165" rx="10" fill="#141816" stroke="#2a312d" stroke-width="1"/>
+  <rect x="0" y="0" width="420" height="2.5" rx="1.25" fill="#ca9a32"/>
 
   <g transform="translate(22, 22)">
-    <rect width="34" height="34" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
-    <line x1="8" y1="12" x2="21" y2="12" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
-    <line x1="8" y1="17" x2="26" y2="17" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
-    <line x1="8" y1="22" x2="17" y2="22" stroke="#64748b" stroke-width="1.6" stroke-linecap="round"/>
+    <rect width="36" height="36" rx="8" fill="#1c221e" stroke="#4a5740" stroke-width="1"/>
+    <line x1="9" y1="12.5" x2="22" y2="12.5" stroke="#d4d8d2" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="9" y1="18" x2="27" y2="18" stroke="#ca9a32" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="9" y1="23.5" x2="18" y2="23.5" stroke="#8ea378" stroke-width="1.6" stroke-linecap="round"/>
   </g>
 
-  <rect x="292" y="27" width="104" height="22" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
-  <text x="344" y="42" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">C · Linux</text>
+  <rect x="292" y="27" width="104" height="22" rx="6" fill="#1a1f1c" stroke="#2e3732" stroke-width="1"/>
+  <text x="344" y="42" text-anchor="middle" fill="#a3a8a2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">C · Linux</text>
 
-  <text x="22" y="80" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700">
+  <text x="22" y="82" fill="#eceee9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700">
     XDPFW
   </text>
-  <text x="22" y="103" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
+  <text x="22" y="104" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
     Düşük gecikmeli ağ trafiği izleme, kural yönetimi
   </text>
-  <text x="22" y="121" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
+  <text x="22" y="122" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
     ve yüksek hızlı güvenlik duvarı uygulaması.
   </text>
-  <text x="22" y="145" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
+  <text x="22" y="146" fill="#ca9a32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
     Ağ Güvenlik Duvarı · Trafik İzleme
   </text>
 </svg>

@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 165" width="420" height="165" role="img" aria-label="SentinelMind AI">
-  <rect width="420" height="165" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
-  <rect x="0" y="0" width="420" height="3" rx="1.5" fill="#0f172a"/>
+  <rect width="420" height="165" rx="10" fill="#141816" stroke="#2a312d" stroke-width="1"/>
+  <rect x="0" y="0" width="420" height="2.5" rx="1.25" fill="#6b7c59"/>
 
   <g transform="translate(22, 22)">
-    <rect width="34" height="34" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
-    <path d="M17 8 L24 11 V16 C24 20.5 21 24 17 25.5 C13 24 10 20.5 10 16 V11 Z" fill="none" stroke="#2563eb" stroke-width="1.6"/>
-    <circle cx="17" cy="16.5" r="2" fill="#0f172a"/>
+    <rect width="36" height="36" rx="8" fill="#1c221e" stroke="#4a5740" stroke-width="1"/>
+    <path d="M18 8 L26 11.5 V17 C26 22 22.5 26 18 27.5 C13.5 26 10 22 10 17 V11.5 Z" fill="none" stroke="#8ea378" stroke-width="1.6"/>
+    <circle cx="18" cy="17.5" r="2.2" fill="#ca9a32"/>
   </g>
 
-  <rect x="276" y="27" width="120" height="22" rx="11" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
-  <text x="336" y="42" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Azure · Python</text>
+  <rect x="276" y="27" width="120" height="22" rx="6" fill="#1a1f1c" stroke="#2e3732" stroke-width="1"/>
+  <text x="336" y="42" text-anchor="middle" fill="#a3a8a2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Azure · Python</text>
 
-  <text x="22" y="80" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700">
+  <text x="22" y="82" fill="#eceee9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700">
     SentinelMind AI
   </text>
-  <text x="22" y="103" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
+  <text x="22" y="104" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
     Bulut güvenliği bulgularını birleştiren, risk skorlayan
   </text>
-  <text x="22" y="121" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
+  <text x="22" y="122" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
     ve olay yönetimini kolaylaştıran izleme platformu.
   </text>
-  <text x="22" y="145" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
+  <text x="22" y="146" fill="#7d8f69" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
     Bulut Güvenliği · Olay Yönetimi
   </text>
 </svg>

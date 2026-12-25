@@ -1,93 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 210" width="860" height="210" role="img" aria-label="Esat Özen — Ağ Mühendisliği ve Ağ Güvenliği, Kocaeli - Elazığ">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220" role="img" aria-label="Esat Özen — Ağ Mühendisliği ve Ağ Güvenliği, Kocaeli - Elazığ Haritası">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f8fafc"/>
+      <stop offset="0%" stop-color="#0d0f0e"/>
+      <stop offset="100%" stop-color="#151917"/>
     </linearGradient>
-    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="0.8" fill="#e2e8f0"/>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.8" fill="#222825"/>
     </pattern>
   </defs>
 
-  <!-- Base card -->
-  <rect width="860" height="210" rx="14" fill="url(#bg)" stroke="#e2e8f0" stroke-width="1.2"/>
-  <rect width="860" height="210" rx="14" fill="url(#dots)"/>
-  <rect x="0" y="0" width="860" height="3.5" rx="1.75" fill="#2563eb"/>
+  <!-- Base -->
+  <rect width="860" height="220" rx="12" fill="url(#bg)" stroke="#2a312d" stroke-width="1"/>
+  <rect width="860" height="220" rx="12" fill="url(#dots)"/>
+  <rect x="0" y="0" width="860" height="3" rx="1.5" fill="#6b7c59"/>
 
-  <!-- Left typography -->
-  <text x="44" y="54" fill="#2563eb" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1">
+  <!-- Left Typography -->
+  <text x="44" y="56" fill="#ca9a32" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1">
     AĞ MÜHENDİSLİĞİ &amp; AĞ GÜVENLİĞİ
   </text>
 
-  <text x="44" y="98" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.6">
+  <text x="44" y="102" fill="#eceee9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.6">
     Esat Özen
   </text>
 
-  <text x="44" y="130" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5">
+  <text x="44" y="134" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5">
     Fırat Üniversitesi · Adli Bilişim Mühendisliği
   </text>
 
-  <rect x="44" y="148" width="114" height="26" rx="13" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
-  <circle cx="59" cy="161" r="3" fill="#2563eb"/>
-  <text x="69" y="165" fill="#1e3a8a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">
+  <rect x="44" y="154" width="114" height="26" rx="6" fill="#181c1a" stroke="#36403a" stroke-width="1"/>
+  <circle cx="59" cy="167" r="3" fill="#7d8f69"/>
+  <text x="69" y="171" fill="#d4d8d2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">
     @ozenesatt
   </text>
 
-  <!-- Right side: Kocaeli & Elazig figures connected by a clean network map -->
+  <!-- Right Side: Turkey Map with Kocaeli <-> Elazig Network Route -->
   <g transform="translate(465, 22)">
-    <!-- Subtle map frame -->
-    <rect x="0" y="0" width="365" height="166" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <rect x="0" y="0" width="365" height="176" rx="10" fill="#111413" stroke="#262c29" stroke-width="1"/>
 
-    <!-- Network connection arc + intermediate nodes -->
-    <path d="M84 68 C135 28, 225 28, 276 68" fill="none" stroke="#93c5fd" stroke-width="1.8" stroke-dasharray="4 4"/>
-    <path d="M84 68 Q180 98 276 68" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+    <!-- Subtle map header label -->
+    <text x="16" y="22" fill="#6b7c59" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="0.8">
+      NET-MAP // TR
+    </text>
+    <text x="349" y="22" text-anchor="end" fill="#68706b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">
+      41 ↔ 23
+    </text>
 
-    <!-- Mid-route network nodes -->
-    <circle cx="145" cy="48" r="3.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
-    <circle cx="218" cy="48" r="3.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
-    <circle cx="180" cy="83" r="4.5" fill="#2563eb"/>
-    <circle cx="180" cy="83" r="8" fill="#2563eb" fill-opacity="0.14"/>
+    <!-- Stylized Turkey Map Outline -->
+    <g transform="translate(6, 12)">
+      <path d="M18,38 L42,26 L65,30 L74,42 L112,35 L155,27 L195,27 L232,37 L276,39 L316,33 L332,42 L346,64 L338,86 L346,108 L332,126 L294,128 L254,134 L214,132 L192,145 L180,128 L144,126 L112,138 L80,136 L50,132 L30,116 L22,94 L30,74 L20,56 Z"
+            fill="#1b211e" stroke="#3c4740" stroke-width="1.3" stroke-linejoin="round"/>
 
-    <!-- KOCAELI FIGURE (Left): Izmit Clock Tower + Gulf Suspension Bridge -->
-    <g transform="translate(22, 62)">
-      <!-- Water / Gulf wave -->
-      <path d="M4 68 Q22 63 40 68 T76 68 T112 68" fill="none" stroke="#93c5fd" stroke-width="1.5" stroke-linecap="round"/>
-      <!-- Suspension Bridge (Osmangazi) -->
-      <line x1="6" y1="60" x2="108" y2="60" stroke="#64748b" stroke-width="1.6"/>
-      <line x1="34" y1="30" x2="34" y2="66" stroke="#334155" stroke-width="2"/>
-      <line x1="82" y1="30" x2="82" y2="66" stroke="#334155" stroke-width="2"/>
-      <path d="M10 60 Q22 46 34 32 Q58 54 82 32 Q95 46 106 60" fill="none" stroke="#94a3b8" stroke-width="1.2"/>
-      <!-- Izmit Clock Tower silhouette -->
-      <rect x="52" y="24" width="12" height="36" rx="1" fill="#0f172a"/>
-      <polygon points="50,24 58,14 66,24" fill="#2563eb"/>
-      <circle cx="58" cy="31" r="2.2" fill="#ffffff"/>
+      <!-- Marmara Sea subtle detail -->
+      <ellipse cx="66" cy="52" rx="12" ry="5" fill="#111413" stroke="#2e3732" stroke-width="0.9"/>
+
+      <!-- Network Route Arc: Kocaeli (88,50) <-> Elazig (246,90) -->
+      <path d="M88,50 Q168,38 246,90" fill="none" stroke="#6b7c59" stroke-width="1.6" stroke-dasharray="4 3"/>
+      <path d="M88,50 Q162,82 246,90" fill="none" stroke="#ca9a32" stroke-width="1.5" stroke-opacity="0.85"/>
+
+      <!-- Intermediate hop dots -->
+      <circle cx="146" cy="64" r="2.5" fill="#111413" stroke="#7d8f69" stroke-width="1.4"/>
+      <circle cx="196" cy="79" r="2.5" fill="#111413" stroke="#ca9a32" stroke-width="1.4"/>
+
+      <!-- Pin 1: Kocaeli (41) -->
+      <circle cx="88" cy="50" r="8" fill="#ca9a32" fill-opacity="0.16"/>
+      <circle cx="88" cy="50" r="4" fill="#ca9a32" stroke="#111413" stroke-width="1.4"/>
+      <rect x="44" y="62" width="66" height="20" rx="4" fill="#141816" stroke="#36403a" stroke-width="0.9"/>
+      <text x="77" y="75.5" text-anchor="middle" fill="#eceee9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600">Kocaeli</text>
+
+      <!-- Pin 2: Elazig (23) -->
+      <circle cx="246" cy="90" r="8" fill="#7d8f69" fill-opacity="0.22"/>
+      <circle cx="246" cy="90" r="4" fill="#8ea378" stroke="#111413" stroke-width="1.4"/>
+      <rect x="216" y="101" width="60" height="20" rx="4" fill="#141816" stroke="#36403a" stroke-width="0.9"/>
+      <text x="246" y="114.5" text-anchor="middle" fill="#eceee9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600">Elazığ</text>
     </g>
-    <!-- Kocaeli node dot & label -->
-    <circle cx="80" cy="68" r="4" fill="#0f172a" stroke="#ffffff" stroke-width="1.5"/>
-    <text x="80" y="150" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700">Kocaeli</text>
-
-    <!-- ELAZIG FIGURE (Right): Harput Castle on Hill -->
-    <g transform="translate(230, 62)">
-      <!-- Hill silhouette -->
-      <path d="M6 68 Q34 48 64 46 Q94 46 112 68 Z" fill="#e2e8f0"/>
-      <!-- Harput Castle walls & towers -->
-      <rect x="34" y="26" width="44" height="24" fill="#0f172a"/>
-      <!-- Battlements -->
-      <rect x="34" y="21" width="6" height="5" fill="#0f172a"/>
-      <rect x="44" y="21" width="6" height="5" fill="#0f172a"/>
-      <rect x="54" y="21" width="6" height="5" fill="#0f172a"/>
-      <rect x="64" y="21" width="6" height="5" fill="#0f172a"/>
-      <rect x="72" y="21" width="6" height="5" fill="#0f172a"/>
-      <!-- Keep / Main Tower -->
-      <rect x="48" y="13" width="16" height="13" fill="#2563eb"/>
-      <rect x="48" y="9" width="4" height="4" fill="#2563eb"/>
-      <rect x="54" y="9" width="4" height="4" fill="#2563eb"/>
-      <rect x="60" y="9" width="4" height="4" fill="#2563eb"/>
-      <!-- Arched gate -->
-      <path d="M52 50 V40 A4 4 0 0 1 60 40 V50 Z" fill="#ffffff"/>
-    </g>
-    <!-- Elazig node dot & label -->
-    <circle cx="286" cy="68" r="4" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
-    <text x="286" y="150" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700">Elazığ</text>
   </g>
 </svg>

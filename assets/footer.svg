@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 54" width="860" height="54" role="img" aria-label="Footer">
-  <rect width="860" height="54" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
-  <line x1="24" y1="27" x2="275" y2="27" stroke="#e2e8f0" stroke-width="1"/>
-  <circle cx="287" cy="27" r="2.5" fill="#2563eb"/>
-  <text x="430" y="31" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
+  <rect width="860" height="54" rx="10" fill="#0d0f0e" stroke="#2a312d" stroke-width="1"/>
+  <line x1="24" y1="27" x2="270" y2="27" stroke="#262c29" stroke-width="1"/>
+  <circle cx="282" cy="27" r="2.5" fill="#ca9a32"/>
+  <text x="430" y="31" text-anchor="middle" fill="#8c948e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
     Kocaeli · Elazığ · Ağ Mühendisliği
   </text>
-  <circle cx="573" cy="27" r="2.5" fill="#2563eb"/>
-  <line x1="585" y1="27" x2="836" y2="27" stroke="#e2e8f0" stroke-width="1"/>
+  <circle cx="578" cy="27" r="2.5" fill="#7d8f69"/>
+  <line x1="590" y1="27" x2="836" y2="27" stroke="#262c29" stroke-width="1"/>
 </svg>

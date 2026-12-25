@@ -1,4 +1,4 @@
-<a href="https://github.com/ozenesatt"><img src="assets/header.svg" width="100%" alt="Esat Özen — Ağ Mühendisliği ve Ağ Güvenliği"></a>
+<a href="https://github.com/ozenesatt"><img src="assets/header.svg" width="100%" alt="Esat Özen — Ağ Mühendisliği ve Ağ Güvenliği, Kocaeli - Elazığ"></a>
 
 <p align="center">
   <a href="https://github.com/ozenesatt"><b>GitHub</b></a> &nbsp;·&nbsp;
@@ -37,8 +37,8 @@ Merhaba, ben **Esat Özen**. Fırat Üniversitesi Adli Bilişim Mühendisliği 3
 ### GitHub İstatistikleri
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ozenesatt&show_icons=true&bg_color=f8fafc&title_color=0f172a&icon_color=2563eb&text_color=334155&border_color=e2e8f0" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ozenesatt&layout=compact&bg_color=f8fafc&title_color=0f172a&text_color=334155&border_color=e2e8f0" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ozenesatt&show_icons=true&bg_color=0d0f0e&title_color=ca9a32&icon_color=7d8f69&text_color=d4d8d2&border_color=2a312d" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ozenesatt&layout=compact&bg_color=0d0f0e&title_color=ca9a32&text_color=d4d8d2&border_color=2a312d" height="160" />
 </p>
 
 &nbsp;
