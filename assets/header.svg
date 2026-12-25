@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 200" width="860" height="200" role="img" aria-label="Esat Özen — Network and Network Security">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f19"/>
+      <stop offset="100%" stop-color="#131b2e"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#1e293b"/>
+    </pattern>
+  </defs>
+
+  <rect width="860" height="200" rx="12" fill="url(#bg)" stroke="#263042" stroke-width="1"/>
+  <rect width="860" height="200" rx="12" fill="url(#grid)"/>
+
+  <!-- Subtle network topology motif -->
+  <g stroke="#293548" stroke-width="1.2" fill="none">
+    <line x1="610" y1="62" x2="685" y2="44"/>
+    <line x1="685" y1="44" x2="765" y2="78"/>
+    <line x1="610" y1="62" x2="660" y2="122"/>
+    <line x1="660" y1="122" x2="765" y2="78"/>
+    <line x1="660" y1="122" x2="740" y2="152"/>
+    <line x1="765" y1="78" x2="812" y2="126"/>
+    <line x1="740" y1="152" x2="812" y2="126"/>
+  </g>
+  <g>
+    <circle cx="610" cy="62" r="4" fill="#0b0f19" stroke="#93c5fd" stroke-width="1.5"/>
+    <circle cx="685" cy="44" r="3.5" fill="#0b0f19" stroke="#334155" stroke-width="1.5"/>
+    <circle cx="765" cy="78" r="4.5" fill="#0b0f19" stroke="#f59e0b" stroke-width="1.8"/>
+    <circle cx="660" cy="122" r="3.5" fill="#0b0f19" stroke="#334155" stroke-width="1.5"/>
+    <circle cx="740" cy="152" r="3.5" fill="#0b0f19" stroke="#93c5fd" stroke-width="1.5"/>
+    <circle cx="812" cy="126" r="3.5" fill="#0b0f19" stroke="#334155" stroke-width="1.5"/>
+  </g>
+
+  <text x="48" y="58" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="0.5">
+    $ whoami --netsec
+  </text>
+  <text x="48" y="102" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.5">
+    Esat Özen
+  </text>
+  <text x="48" y="136" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">
+    Network &amp; Network Security · Packet Filtering · Linux Systems
+  </text>
+  <text x="48" y="164" fill="#93c5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+    @ozenesatt
+  </text>
+</svg>

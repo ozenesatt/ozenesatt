@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220" role="img" aria-label="Toolbox: Networking, Security and Systems">
+  <rect width="860" height="220" rx="12" fill="#0b0f19" stroke="#263042" stroke-width="1"/>
+
+  <rect x="20" y="20" width="260" height="180" rx="8" fill="#121722" stroke="#1e293b" stroke-width="1"/>
+  <text x="36" y="48" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">
+    01 / NETWORKING
+  </text>
+  <line x1="36" y1="60" x2="264" y2="60" stroke="#1e293b" stroke-width="1"/>
+  <text x="36" y="86" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">TCP/IP &amp; Subnetting</text>
+  <text x="36" y="112" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">Routing &amp; Switching (BGP, OSPF)</text>
+  <text x="36" y="138" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">VLANs, NAT &amp; DNS / DHCP</text>
+  <text x="36" y="164" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">WireGuard &amp; IPsec VPN</text>
+
+  <rect x="300" y="20" width="260" height="180" rx="8" fill="#121722" stroke="#1e293b" stroke-width="1"/>
+  <text x="316" y="48" fill="#93c5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">
+    02 / SECURITY &amp; ANALYSIS
+  </text>
+  <line x1="316" y1="60" x2="544" y2="60" stroke="#1e293b" stroke-width="1"/>
+  <text x="316" y="86" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">Wireshark &amp; tcpdump</text>
+  <text x="316" y="112" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">XDP, Netfilter &amp; nftables</text>
+  <text x="316" y="138" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">Prowler, Wazuh &amp; Nmap</text>
+  <text x="316" y="164" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">IDS / IPS &amp; Traffic Filtering</text>
+
+  <rect x="580" y="20" width="260" height="180" rx="8" fill="#121722" stroke="#1e293b" stroke-width="1"/>
+  <text x="596" y="48" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">
+    03 / SYSTEMS &amp; CODE
+  </text>
+  <line x1="596" y1="60" x2="824" y2="60" stroke="#1e293b" stroke-width="1"/>
+  <text x="596" y="86" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">Linux Administration</text>
+  <text x="596" y="112" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">C &amp; Low-Level Networking</text>
+  <text x="596" y="138" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">Python &amp; Bash Automation</text>
+  <text x="596" y="164" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">Docker &amp; Azure Cloud</text>
+</svg>

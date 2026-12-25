@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 175" width="420" height="175" role="img" aria-label="xdpfw — XDP packet filtering firewall in C">
+  <rect width="420" height="175" rx="10" fill="#121722" stroke="#263042" stroke-width="1"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="420" height="3" rx="1.5" fill="#93c5fd"/>
+
+  <!-- Minimal packet filter icon -->
+  <g transform="translate(24, 24)">
+    <rect width="34" height="34" rx="8" fill="#1a2232" stroke="#2d3a50" stroke-width="1"/>
+    <line x1="8" y1="12" x2="20" y2="12" stroke="#93c5fd" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="8" y1="17" x2="26" y2="17" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="8" y1="22" x2="16" y2="22" stroke="#93c5fd" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="24" cy="12" r="2" fill="#f59e0b"/>
+  </g>
+
+  <!-- Language pill -->
+  <rect x="352" y="28" width="44" height="22" rx="11" fill="#1a2232" stroke="#2d3a50" stroke-width="1"/>
+  <circle cx="365" cy="39" r="3" fill="#94a3b8"/>
+  <text x="374" y="43" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">C</text>
+
+  <!-- Title -->
+  <text x="24" y="84" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700">
+    xdpfw
+  </text>
+
+  <!-- Description -->
+  <text x="24" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
+    High-speed XDP-based firewall and kernel-level
+  </text>
+  <text x="24" y="126" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
+    network packet filtering built in C for low-latency
+  </text>
+  <text x="24" y="144" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
+    perimeter defense.
+  </text>
+</svg>

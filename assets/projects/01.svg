@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 175" width="420" height="175" role="img" aria-label="sentinelmind — AI-assisted Azure cloud security platform">
+  <rect width="420" height="175" rx="10" fill="#121722" stroke="#263042" stroke-width="1"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="420" height="3" rx="1.5" fill="#f59e0b"/>
+
+  <!-- Minimal shield + node icon -->
+  <g transform="translate(24, 24)">
+    <rect width="34" height="34" rx="8" fill="#1a2232" stroke="#2d3a50" stroke-width="1"/>
+    <path d="M17 7 L25 10.5 V16.5 C25 21.5 21.5 25.5 17 27 C12.5 25.5 9 21.5 9 16.5 V10.5 Z" fill="none" stroke="#f59e0b" stroke-width="1.6"/>
+    <circle cx="17" cy="16.5" r="2.2" fill="#93c5fd"/>
+  </g>
+
+  <!-- Language pill -->
+  <rect x="332" y="28" width="64" height="22" rx="11" fill="#1a2232" stroke="#2d3a50" stroke-width="1"/>
+  <circle cx="345" cy="39" r="3" fill="#3572A5"/>
+  <text x="354" y="43" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Python</text>
+
+  <!-- Title -->
+  <text x="24" y="84" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700">
+    sentinelmind
+  </text>
+
+  <!-- Description -->
+  <text x="24" y="108" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
+    AI-assisted Azure cloud security platform combining
+  </text>
+  <text x="24" y="126" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
+    Prowler, Wazuh, risk scoring, RAG &amp; human-approved
+  </text>
+  <text x="24" y="144" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
+    remediation.
+  </text>
+</svg>
