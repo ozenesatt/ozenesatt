@@ -1,25 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 165" width="420" height="165" role="img" aria-label="Backhaul KPI Studio">
-  <rect width="420" height="165" rx="10" fill="#141816" stroke="#2a312d" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 175" width="420" height="175" role="img" aria-label="Backhaul KPI Studio">
+  <defs>
+    <!-- Pattern: Diagonal telemetry scanlines -->
+    <pattern id="kpiWave" width="16" height="16" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="16" x2="16" y2="0" stroke="#1d221f" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+
+  <rect width="420" height="175" rx="10" fill="#131715" stroke="#2a312d" stroke-width="1"/>
+  <rect width="420" height="175" rx="10" fill="url(#kpiWave)"/>
   <rect x="0" y="0" width="420" height="2.5" rx="1.25" fill="#ca9a32"/>
 
-  <g transform="translate(22, 22)">
-    <rect width="36" height="36" rx="8" fill="#1c221e" stroke="#4a5740" stroke-width="1"/>
-    <path d="M7 21 H12 L15.5 12 L20 24 L23.5 16 H29" fill="none" stroke="#ca9a32" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Decorative right-side redundant link KPI motif -->
+  <g transform="translate(305, 92)" opacity="0.32" fill="none">
+    <path d="M0,24 L18,24 L28,8 L42,34 L54,14 L68,24 L92,24" stroke="#ca9a32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="28" cy="8" r="2.2" fill="#ca9a32"/>
+    <circle cx="54" cy="14" r="2.2" fill="#8ea378"/>
   </g>
 
-  <rect x="276" y="27" width="120" height="22" rx="6" fill="#1a1f1c" stroke="#2e3732" stroke-width="1"/>
-  <text x="336" y="42" text-anchor="middle" fill="#a3a8a2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Python · Docker</text>
+  <!-- Matched Icon: Dual-Link Redundancy + Telemetry Pulse -->
+  <g transform="translate(22, 22)">
+    <rect width="38" height="38" rx="8" fill="#1c221e" stroke="#4a5740" stroke-width="1"/>
+    <circle cx="10" cy="19" r="2.4" fill="#8ea378"/>
+    <circle cx="28" cy="19" r="2.4" fill="#ca9a32"/>
+    <path d="M12.5 17.5 Q19 10 25.5 17.5" fill="none" stroke="#8ea378" stroke-width="1.4"/>
+    <path d="M12.5 20.5 Q19 28 25.5 20.5" fill="none" stroke="#ca9a32" stroke-width="1.4" stroke-dasharray="2.5 2"/>
+  </g>
 
-  <text x="22" y="82" fill="#eceee9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700">
+  <rect x="276" y="28" width="120" height="22" rx="6" fill="#181c1a" stroke="#2e3732" stroke-width="1"/>
+  <text x="336" y="43" text-anchor="middle" fill="#a3a8a2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Python · Docker</text>
+
+  <text x="22" y="84" fill="#eceee9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700">
     Backhaul KPI Studio
   </text>
-  <text x="22" y="104" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
+  <text x="22" y="106" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
     Ağ yedekliliği, hat kapasitesi ve bağlantı
   </text>
-  <text x="22" y="122" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
+  <text x="22" y="124" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
     kesintilerinin servis etkisini ölçen analiz aracı.
   </text>
-  <text x="22" y="146" fill="#ca9a32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
+  <text x="22" y="152" fill="#ca9a32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
     OSPF · Gecikme &amp; Kapasite Analizi
   </text>
 </svg>

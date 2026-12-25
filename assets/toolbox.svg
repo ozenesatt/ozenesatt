@@ -1,50 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 244" width="860" height="244" role="img" aria-label="Teknik Yetkinlikler">
-  <rect width="860" height="244" rx="12" fill="#0d0f0e" stroke="#2a312d" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 356" width="860" height="356" role="img" aria-label="Teknik Yetkinlikler">
+  <rect width="860" height="356" rx="12" fill="#0d0f0e" stroke="#2a312d" stroke-width="1"/>
 
-  <!-- Card 1: Ağ Mimarisi (Router / Network Icon) -->
-  <rect x="20" y="20" width="400" height="94" rx="10" fill="#141816" stroke="#262c29" stroke-width="1"/>
+  <!-- Card 1: Ağ Temelleri & Switching -->
+  <rect x="20" y="20" width="400" height="96" rx="10" fill="#141816" stroke="#262c29" stroke-width="1"/>
   <g transform="translate(36, 36)">
     <rect width="38" height="38" rx="8" fill="#1c221e" stroke="#4a5740" stroke-width="1"/>
-    <!-- Router body + antennas -->
-    <line x1="13" y1="11" x2="13" y2="18" stroke="#ca9a32" stroke-width="1.5" stroke-linecap="round"/>
-    <line x1="25" y1="11" x2="25" y2="18" stroke="#ca9a32" stroke-width="1.5" stroke-linecap="round"/>
-    <rect x="8" y="18" width="22" height="10" rx="2.5" fill="none" stroke="#8ea378" stroke-width="1.6"/>
-    <circle cx="13" cy="23" r="1.3" fill="#ca9a32"/>
-    <circle cx="18" cy="23" r="1.3" fill="#8ea378"/>
-    <line x1="23" y1="23" x2="26" y2="23" stroke="#d4d8d2" stroke-width="1.5" stroke-linecap="round"/>
+    <!-- Switch ports icon -->
+    <rect x="7" y="13" width="24" height="12" rx="2" fill="none" stroke="#8ea378" stroke-width="1.5"/>
+    <rect x="10" y="17" width="3" height="4" fill="#ca9a32"/>
+    <rect x="15" y="17" width="3" height="4" fill="#8ea378"/>
+    <rect x="20" y="17" width="3" height="4" fill="#8ea378"/>
+    <rect x="25" y="17" width="3" height="4" fill="#ca9a32"/>
   </g>
-  <text x="86" y="50" fill="#eceee9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">Ağ Mimarisi &amp; Yönlendirme</text>
-  <text x="86" y="70" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">TCP/IP · VLAN Segmentasyonu · Yedekli Topolojiler</text>
-  <text x="86" y="89" fill="#7d8f69" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">OSPF · BGP · HSRP/VRRP · STP</text>
+  <text x="86" y="50" fill="#eceee9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">Ağ Mimarisi &amp; Anahtarlama</text>
+  <text x="86" y="70" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">TCP/IP · IPv4 · Subnetting · VLAN · Trunk</text>
+  <text x="86" y="89" fill="#7d8f69" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">STP / PVST · EtherChannel · Ağ Segmentasyonu</text>
 
-  <!-- Card 2: Ağ Güvenliği (Shield + Lock Icon) -->
-  <rect x="440" y="20" width="400" height="94" rx="10" fill="#141816" stroke="#262c29" stroke-width="1"/>
+  <!-- Card 2: Yönlendirme & Yedeklilik -->
+  <rect x="440" y="20" width="400" height="96" rx="10" fill="#141816" stroke="#262c29" stroke-width="1"/>
   <g transform="translate(456, 36)">
     <rect width="38" height="38" rx="8" fill="#1c221e" stroke="#4a5740" stroke-width="1"/>
-    <path d="M19 8 L28 12 V18.5 C28 24 24 28.2 19 30 C14 28.2 10 24 10 18.5 V12 Z" fill="none" stroke="#8ea378" stroke-width="1.6"/>
+    <!-- Mesh routing icon -->
+    <circle cx="11" cy="19" r="2.5" fill="#ca9a32"/>
+    <circle cx="20" cy="11" r="2.5" fill="#8ea378"/>
+    <circle cx="20" cy="27" r="2.5" fill="#8ea378"/>
+    <circle cx="27" cy="19" r="2.5" fill="#d4d8d2"/>
+    <line x1="13" y1="17" x2="18" y2="12.5" stroke="#5c6b4f" stroke-width="1.3"/>
+    <line x1="13" y1="21" x2="18" y2="25.5" stroke="#5c6b4f" stroke-width="1.3"/>
+    <line x1="22" y1="12.5" x2="25.5" y2="17" stroke="#ca9a32" stroke-width="1.3"/>
+    <line x1="22" y1="25.5" x2="25.5" y2="21" stroke="#5c6b4f" stroke-width="1.3"/>
+  </g>
+  <text x="506" y="50" fill="#eceee9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">Yönlendirme &amp; Yüksek Erişilebilirlik</text>
+  <text x="506" y="70" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Dinamik Yönlendirme · Yedekli Geçit Tasarımı</text>
+  <text x="506" y="89" fill="#ca9a32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">OSPF · BGP · HSRP · VRRP · FRRouting</text>
+
+  <!-- Card 3: Ağ Güvenliği & Trafik Analizi -->
+  <rect x="20" y="130" width="400" height="96" rx="10" fill="#141816" stroke="#262c29" stroke-width="1"/>
+  <g transform="translate(36, 146)">
+    <rect width="38" height="38" rx="8" fill="#1c221e" stroke="#4a5740" stroke-width="1"/>
+    <!-- Shield + lock -->
+    <path d="M19 8 L28 12 V18.5 C28 24 24 28.2 19 30 C14 28.2 10 24 10 18.5 V12 Z" fill="none" stroke="#8ea378" stroke-width="1.5"/>
     <rect x="15.5" y="17.5" width="7" height="5.5" rx="1.2" fill="none" stroke="#ca9a32" stroke-width="1.4"/>
     <path d="M17 17.5 V15.5 A2 2 0 0 1 21 15.5 V17.5" fill="none" stroke="#ca9a32" stroke-width="1.4"/>
   </g>
-  <text x="506" y="50" fill="#eceee9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">Ağ Güvenliği &amp; Trafik Analizi</text>
-  <text x="506" y="70" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Trafik Analizi · Güvenlik Duvarı · Olay İzleme</text>
-  <text x="506" y="89" fill="#7d8f69" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Wireshark · tcpdump · Wazuh · Nmap</text>
+  <text x="86" y="160" fill="#eceee9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">Ağ Güvenliği &amp; Olay İzleme</text>
+  <text x="86" y="180" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Paket İnceleme · Güvenlik Duvarı · SIEM</text>
+  <text x="86" y="199" fill="#7d8f69" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Wireshark · tcpdump · Nmap · Suricata · Wazuh</text>
 
-  <!-- Card 3: Sistem & Otomasyon (Terminal Icon) -->
-  <rect x="20" y="130" width="400" height="94" rx="10" fill="#141816" stroke="#262c29" stroke-width="1"/>
-  <g transform="translate(36, 146)">
+  <!-- Card 4: Linux & Sistem Altyapısı -->
+  <rect x="440" y="130" width="400" height="96" rx="10" fill="#141816" stroke="#262c29" stroke-width="1"/>
+  <g transform="translate(456, 146)">
     <rect width="38" height="38" rx="8" fill="#181c1a" stroke="#36403a" stroke-width="1"/>
+    <!-- Terminal icon -->
     <rect x="8" y="10" width="22" height="18" rx="3" fill="none" stroke="#9ca39e" stroke-width="1.5"/>
     <path d="M13 16 L17 19 L13 22" fill="none" stroke="#ca9a32" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
     <line x1="19" y1="22" x2="25" y2="22" stroke="#8ea378" stroke-width="1.6" stroke-linecap="round"/>
   </g>
-  <text x="86" y="160" fill="#eceee9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">Sistem, Bulut &amp; Otomasyon</text>
-  <text x="86" y="180" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Linux Altyapı · Bulut Güvenliği · Konteynerler</text>
-  <text x="86" y="199" fill="#ca9a32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Python · C/C++ · Bash · Docker · Azure</text>
+  <text x="506" y="160" fill="#eceee9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">Linux &amp; Sistem Güvenliği</text>
+  <text x="506" y="180" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Sistem Yönetimi · İzole Sanal Ağ · Servis Sertleştirme</text>
+  <text x="506" y="199" fill="#ca9a32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Linux · Firewall · Trafik Filtreleme · Raporlama</text>
 
-  <!-- Card 4: Laboratuvar & Simülasyon (Server Rack Icon) -->
-  <rect x="440" y="130" width="400" height="94" rx="10" fill="#141816" stroke="#262c29" stroke-width="1"/>
-  <g transform="translate(456, 146)">
+  <!-- Card 5: Bulut & Konteyner -->
+  <rect x="20" y="240" width="400" height="96" rx="10" fill="#141816" stroke="#262c29" stroke-width="1"/>
+  <g transform="translate(36, 256)">
     <rect width="38" height="38" rx="8" fill="#181c1a" stroke="#36403a" stroke-width="1"/>
+    <!-- Cloud + container nodes -->
+    <path d="M12 24 H26 A4 4 0 0 0 26.5 16.2 A5.5 5.5 0 0 0 16 14.5 A4.5 4.5 0 0 0 12 24 Z" fill="none" stroke="#8ea378" stroke-width="1.5" stroke-linejoin="round"/>
+    <circle cx="19" cy="20" r="1.5" fill="#ca9a32"/>
+  </g>
+  <text x="86" y="270" fill="#eceee9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">Bulut Güvenliği &amp; Altyapı</text>
+  <text x="86" y="290" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Bulut Ağ Güvenliği · Altyapı Otomasyonu</text>
+  <text x="86" y="309" fill="#7d8f69" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Microsoft Azure · NSG · Bicep · Prowler · Docker</text>
+
+  <!-- Card 6: Yazılım & Ağ Laboratuvarları -->
+  <rect x="440" y="240" width="400" height="96" rx="10" fill="#141816" stroke="#262c29" stroke-width="1"/>
+  <g transform="translate(456, 256)">
+    <rect width="38" height="38" rx="8" fill="#181c1a" stroke="#36403a" stroke-width="1"/>
+    <!-- Server rack / lab -->
     <rect x="9" y="9" width="20" height="8" rx="2" fill="none" stroke="#9ca39e" stroke-width="1.5"/>
     <rect x="9" y="21" width="20" height="8" rx="2" fill="none" stroke="#8ea378" stroke-width="1.5"/>
     <circle cx="13" cy="13" r="1.2" fill="#ca9a32"/>
@@ -52,7 +84,7 @@
     <line x1="17" y1="13" x2="25" y2="13" stroke="#525b56" stroke-width="1.4" stroke-linecap="round"/>
     <line x1="17" y1="25" x2="25" y2="25" stroke="#525b56" stroke-width="1.4" stroke-linecap="round"/>
   </g>
-  <text x="506" y="160" fill="#eceee9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">Laboratuvar &amp; Simülasyon</text>
-  <text x="506" y="180" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Sanal Ağ Topolojileri &amp; 5G Çekirdek Ağı</text>
-  <text x="506" y="199" fill="#ca9a32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">GNS3 · EVE-NG · Packet Tracer · Open5GS</text>
+  <text x="506" y="270" fill="#eceee9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">Yazılım &amp; Simülasyon Ortamları</text>
+  <text x="506" y="290" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Python · C/C++ · Bash · SQL · FastAPI · Git</text>
+  <text x="506" y="309" fill="#ca9a32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">GNS3 · EVE-NG · Packet Tracer · Open5GS</text>
 </svg>

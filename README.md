@@ -1,4 +1,4 @@
-<a href="https://github.com/ozenesatt"><img src="assets/header.svg" width="100%" alt="Esat Özen — Ağ Mühendisliği ve Ağ Güvenliği, Kocaeli - Elazığ"></a>
+<a href="https://github.com/ozenesatt"><img src="assets/header.svg" width="100%" alt="Esat Özen — Network and Security"></a>
 
 <p align="center">
   <a href="https://github.com/ozenesatt"><b>GitHub</b></a> &nbsp;·&nbsp;
@@ -23,14 +23,6 @@ Merhaba, ben **Esat Özen**. Fırat Üniversitesi Adli Bilişim Mühendisliği 3
 ### Teknik Yetkinlikler
 
 <img src="assets/toolbox.svg" width="100%" alt="Teknik Yetkinlikler">
-
-&nbsp;
-
-### Laboratuvar & Topluluk
-
-- **ipspace BGP Labs:** Yönlendirme politikaları, yedekli bağlantılar ve oturum güvenliği üzerine laboratuvar çalışmaları
-- **Open5GS & UERANSIM:** Sanal 5G çekirdek ağı kurulumu ve ağ bileşenleri arası trafik analizi
-- **Fırat Üniversitesi Adli Bilişim Topluluğu:** Core Team üyesi olarak teknik eğitim ve etkinlik organizasyonları
 
 &nbsp;
 

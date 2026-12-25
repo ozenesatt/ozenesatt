@@ -1,27 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 165" width="420" height="165" role="img" aria-label="XDPFW">
-  <rect width="420" height="165" rx="10" fill="#141816" stroke="#2a312d" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 175" width="420" height="175" role="img" aria-label="XDPFW">
+  <defs>
+    <!-- Pattern: Packet stream horizontal matrix -->
+    <pattern id="pktStream" width="28" height="14" patternUnits="userSpaceOnUse">
+      <line x1="2" y1="7" x2="14" y2="7" stroke="#222825" stroke-width="1" stroke-linecap="round"/>
+      <circle cx="20" cy="7" r="1" fill="#2b342f"/>
+    </pattern>
+  </defs>
+
+  <rect width="420" height="175" rx="10" fill="#131715" stroke="#2a312d" stroke-width="1"/>
+  <rect width="420" height="175" rx="10" fill="url(#pktStream)"/>
   <rect x="0" y="0" width="420" height="2.5" rx="1.25" fill="#ca9a32"/>
 
-  <g transform="translate(22, 22)">
-    <rect width="36" height="36" rx="8" fill="#1c221e" stroke="#4a5740" stroke-width="1"/>
-    <line x1="9" y1="12.5" x2="22" y2="12.5" stroke="#d4d8d2" stroke-width="1.6" stroke-linecap="round"/>
-    <line x1="9" y1="18" x2="27" y2="18" stroke="#ca9a32" stroke-width="1.6" stroke-linecap="round"/>
-    <line x1="9" y1="23.5" x2="18" y2="23.5" stroke="#8ea378" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Decorative right-side firewall gate motif -->
+  <g transform="translate(316, 86)" opacity="0.3" fill="none">
+    <line x1="44" y1="0" x2="44" y2="48" stroke="#ca9a32" stroke-width="2" stroke-dasharray="4 3"/>
+    <path d="M0,12 H36 M32,8 L37,12 L32,16" stroke="#8ea378" stroke-width="1.4"/>
+    <path d="M0,36 H34" stroke="#ca9a32" stroke-width="1.4"/>
+    <path d="M35,32 L41,40 M41,32 L35,40" stroke="#ca9a32" stroke-width="1.4"/>
   </g>
 
-  <rect x="292" y="27" width="104" height="22" rx="6" fill="#1a1f1c" stroke="#2e3732" stroke-width="1"/>
-  <text x="344" y="42" text-anchor="middle" fill="#a3a8a2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">C · Linux</text>
+  <!-- Matched Icon: Firewall Wall + Packet Inspection -->
+  <g transform="translate(22, 22)">
+    <rect width="38" height="38" rx="8" fill="#1c221e" stroke="#4a5740" stroke-width="1"/>
+    <!-- Brick firewall / filter gate -->
+    <line x1="22" y1="9" x2="22" y2="29" stroke="#ca9a32" stroke-width="1.8" stroke-dasharray="3 2"/>
+    <path d="M8 14 H18 M15 11.5 L18.5 14 L15 16.5" fill="none" stroke="#8ea378" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M8 24 H18 M25 24 H30" fill="none" stroke="#d4d8d2" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
 
-  <text x="22" y="82" fill="#eceee9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700">
+  <rect x="292" y="28" width="104" height="22" rx="6" fill="#181c1a" stroke="#2e3732" stroke-width="1"/>
+  <text x="344" y="43" text-anchor="middle" fill="#a3a8a2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">C · Linux</text>
+
+  <text x="22" y="84" fill="#eceee9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700">
     XDPFW
   </text>
-  <text x="22" y="104" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
+  <text x="22" y="106" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
     Düşük gecikmeli ağ trafiği izleme, kural yönetimi
   </text>
-  <text x="22" y="122" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
+  <text x="22" y="124" fill="#9ca39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
     ve yüksek hızlı güvenlik duvarı uygulaması.
   </text>
-  <text x="22" y="146" fill="#ca9a32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
+  <text x="22" y="152" fill="#ca9a32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
     Ağ Güvenlik Duvarı · Trafik İzleme
   </text>
 </svg>
