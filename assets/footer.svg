@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 54" width="860" height="54" role="img" aria-label="Footer">
-  <rect width="860" height="54" rx="10" fill="#09090b" stroke="#27272a" stroke-width="1"/>
-  <line x1="24" y1="27" x2="265" y2="27" stroke="#27272a" stroke-width="1"/>
-  <circle cx="277" cy="27" r="2.5" fill="#f43f5e"/>
-  <text x="430" y="31" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
-    Kocaeli · Elazığ · Packet-Level Clarity
+  <rect width="860" height="54" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="24" y1="27" x2="275" y2="27" stroke="#e2e8f0" stroke-width="1"/>
+  <circle cx="287" cy="27" r="2.5" fill="#2563eb"/>
+  <text x="430" y="31" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
+    Kocaeli · Elazığ · Ağ Mühendisliği
   </text>
-  <circle cx="583" cy="27" r="2.5" fill="#f43f5e"/>
-  <line x1="595" y1="27" x2="836" y2="27" stroke="#27272a" stroke-width="1"/>
+  <circle cx="573" cy="27" r="2.5" fill="#2563eb"/>
+  <line x1="585" y1="27" x2="836" y2="27" stroke="#e2e8f0" stroke-width="1"/>
 </svg>
