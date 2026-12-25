@@ -1,9 +1,9 @@
 <a href="https://github.com/ozenesatt"><img src="assets/header.svg" width="100%" alt="Esat Özen — Network and Security"></a>
 
 <p align="center">
-  <a href="https://github.com/ozenesatt"><b>GitHub</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/ozenesat41"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="mailto:ozenesatt@gmail.com"><b>ozenesatt@gmail.com</b></a>
+  <a href="https://www.linkedin.com/in/ozenesat41"><img src="assets/icons/linkedin.svg" height="30" alt="LinkedIn"></a>
+  &nbsp;&nbsp;
+  <a href="mailto:ozenesatt@gmail.com"><img src="assets/icons/mail.svg" height="30" alt="ozenesatt@gmail.com"></a>
 </p>
 
 Merhaba, ben **Esat Özen**. Fırat Üniversitesi Adli Bilişim Mühendisliği 3. sınıf öğrencisiyim ve Kocaeli'de yaşıyorum. **Ağ mühendisliği**, **ağ güvenliği** ve **sistem altyapıları** üzerine çalışıyor; güvenli ağ mimarileri tasarlama, trafik analizi ve olay izleme konularında uygulamalı projeler geliştiriyorum.
