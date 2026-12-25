@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 56" width="860" height="56" role="img" aria-label="Footer">
-  <rect width="860" height="56" rx="10" fill="#0b0f19" stroke="#263042" stroke-width="1"/>
-  <line x1="24" y1="28" x2="256" y2="28" stroke="#1e293b" stroke-width="1"/>
-  <circle cx="268" cy="28" r="2.5" fill="#f59e0b"/>
-  <text x="430" y="32" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
-    keep packets clean &amp; perimeters tight
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 54" width="860" height="54" role="img" aria-label="Footer">
+  <rect width="860" height="54" rx="10" fill="#09090b" stroke="#27272a" stroke-width="1"/>
+  <line x1="24" y1="27" x2="265" y2="27" stroke="#27272a" stroke-width="1"/>
+  <circle cx="277" cy="27" r="2.5" fill="#f43f5e"/>
+  <text x="430" y="31" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
+    Kocaeli · Elazığ · Packet-Level Clarity
   </text>
-  <circle cx="592" cy="28" r="2.5" fill="#93c5fd"/>
-  <line x1="604" y1="28" x2="836" y2="28" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="583" cy="27" r="2.5" fill="#f43f5e"/>
+  <line x1="595" y1="27" x2="836" y2="27" stroke="#27272a" stroke-width="1"/>
 </svg>

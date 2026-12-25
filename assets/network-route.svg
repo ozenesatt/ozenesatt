@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 170" width="860" height="170" role="img" aria-label="Kocaeli - Elazığ Network Route">
+  <rect width="860" height="170" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1"/>
+
+  <!-- Subtle background grid lines -->
+  <line x1="24" y1="42" x2="836" y2="42" stroke="#18181b" stroke-width="1"/>
+  <text x="32" y="28" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="0.6">
+    ROUTE MAP // KOCAELI (HOME) &lt;---&gt; ELAZIG (UNIVERSITY)
+  </text>
+  <text x="828" y="28" text-anchor="end" fill="#f43f5e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">
+    BGP / OSPF LAB TOPOLOGY
+  </text>
+
+  <!-- Backbone links -->
+  <path d="M130 96 C215 96, 235 72, 310 72" fill="none" stroke="#3f3f46" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M310 72 L430 110 L550 72" fill="none" stroke="#f43f5e" stroke-width="2"/>
+  <path d="M550 72 C625 72, 645 96, 730 96" fill="none" stroke="#3f3f46" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="310" y1="72" x2="550" y2="72" stroke="#27272a" stroke-width="1.5"/>
+
+  <!-- Node 1: Kocaeli -->
+  <g transform="translate(46, 62)">
+    <rect width="128" height="68" rx="8" fill="#131317" stroke="#f43f5e" stroke-width="1.3"/>
+    <circle cx="18" cy="22" r="4" fill="#f43f5e"/>
+    <text x="30" y="26" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700">Kocaeli (41)</text>
+    <text x="14" y="46" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">AS 4100 · Home</text>
+    <text x="14" y="59" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">IT Sec &amp; Labs</text>
+  </g>
+
+  <!-- Hop 1: Edge FW / XDP -->
+  <g transform="translate(274, 52)">
+    <rect width="74" height="38" rx="6" fill="#18181b" stroke="#3f3f46" stroke-width="1"/>
+    <text x="37" y="17" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">XDP-GW</text>
+    <text x="37" y="30" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">eBPF filter</text>
+  </g>
+
+  <!-- Hop 2: Core Transit -->
+  <g transform="translate(388, 92)">
+    <rect width="84" height="38" rx="6" fill="#18181b" stroke="#f43f5e" stroke-width="1"/>
+    <text x="42" y="17" text-anchor="middle" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">TR-BACKBONE</text>
+    <text x="42" y="30" text-anchor="middle" fill="#f43f5e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">OSPF / FRR</text>
+  </g>
+
+  <!-- Hop 3: SIEM / Wazuh -->
+  <g transform="translate(512, 52)">
+    <rect width="76" height="38" rx="6" fill="#18181b" stroke="#3f3f46" stroke-width="1"/>
+    <text x="38" y="17" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">SOC-NODE</text>
+    <text x="38" y="30" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">Wazuh SIEM</text>
+  </g>
+
+  <!-- Node 2: Elazığ -->
+  <g transform="translate(686, 62)">
+    <rect width="128" height="68" rx="8" fill="#131317" stroke="#e4e4e7" stroke-width="1.2"/>
+    <circle cx="18" cy="22" r="4" fill="#fafafa"/>
+    <text x="30" y="26" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700">Elazığ (23)</text>
+    <text x="14" y="46" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">AS 2300 · Fırat</text>
+    <text x="14" y="59" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Adli Bilişim</text>
+  </g>
+</svg>
